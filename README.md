@@ -1,6 +1,15 @@
-# Awesome-Zero-Trust-Security-Exchange
+![Awesome Zero Trust Security Exchange Banner](assets/banner.svg)
 
-## Top Zero Trust Security Exchange Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Security-Exchange/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Security-Exchange?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🛡️ Awesome Zero Trust Security Exchange
+
+## 🌐 Top Zero Trust Security Exchange, SASE & SSE Ecosystem
 
 
 
@@ -28,7 +37,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
@@ -40,89 +49,52 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global Zero Trust Security & SASE market is valued at **$35B–$40B+ in 2026** and is projected to exceed **$90B+ by 2030** as enterprises replace legacy VPNs and MPLS with cloud-delivered identity-aware access. The market is **moderately concentrated** at the enterprise SASE/SSE layer—where hyperscale private backbones (Zscaler, Palo Alto, Cloudflare, Cisco, Netskope) capture the majority of spend—while remaining **moderately fragmented** across specialized microsegmentation and self-hosted overlay alternatives.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Key Capabilities & Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cisco Secure Access](https://www.cisco.com/)** | **Converged cloud security**—Essentials, Advantage, and DNS Defense tiers; ZTNA, VPNaaS, SWG, CASB, malware sandbox (500 samples/day), and ThousandEyes insights. Best for Cisco-centric organizations. | ~$8/user/mo (50-user min, annual contract) | Bundled SPA trial (up to 100 seats) / sales PoC | $53.8B rev / ~$220B mkt cap |
+| **[Palo Alto Prisma SASE](https://www.paloaltonetworks.com/prisma/sase)** | **Converged Prisma Access + Prisma SD-WAN**—unified SASE Site License (25 Mbps to 2.5 Gbps) with SWG, ZTNA, and Enterprise editions. Best for enterprises wanting SD-WAN and security under one branch license. | ~$9/user/mo (est. $110–$175+/user/yr) | Up to 30-day PoC / Ultimate Test Drive via sales | $8.0B+ rev / ~$110B mkt cap |
+| **[Akamai Guardicore Platform](https://www.akamai.com/)** | **Unified Zero Trust & microsegmentation**—Guardicore Segmentation (east-west ransomware defense), Enterprise Application Access, SIA, and FIDO2 MFA. Best for organizations needing east-west microsegmentation alongside ZTNA. | ~$10/user/mo (est. enterprise quote) | Sales-guided free trial / PoC | $4.0B rev / ~$14B mkt cap |
+| **[Zscaler Zero Trust Exchange](https://www.zscaler.com/)** | **Largest in-line cloud security platform**—160+ data centers with isolated control, data, and logging planes; digital sovereignty & Zero Trust Everywhere. Best for enterprises needing global scale with strict data residency. | ~$6/user/mo (est. $72–$375+/user/yr) | Sales-guided PoC (no self-service free tier) | $2.2B rev / ~$30B mkt cap |
+| **[Cloudflare One](https://www.cloudflare.com/zero-trust/)** | **Anycast SASE platform**—340 cities in 130 countries, 590 Tbps capacity, single-pass L3–L7 inspection, native RBI, and SSH command logging. Best for teams under 50 users wanting enterprise-grade Zero Trust at zero cost. | $7/user/mo (Standard) | Up to 50 users, $0 forever | $1.7B rev / ~$35B mkt cap |
+| **[Netskope One](https://www.netskope.com/)** | **Data-centric SSE with next-gen SD-WAN**—NewEdge private cloud (75+ regions, 99.999% uptime), SWG, CASB, ZTNA, FWaaS, and deep DLP. Best for organizations where data protection is the #1 priority. | ~$12/user/mo ($12–$18/user/mo benchmark) | Up to 500 users for 3 months (guided trial) | $7.5B valuation / ~$500M ARR |
+| **[Cato Networks](https://www.catonetworks.com/)** | **AI-native SASE platform**—modular AI Security, SD-WAN, SSE, and Universal ZTNA on Neural Edge (85+ PoPs, 99.999% SLA). Best for organizations wanting modular adoption on a single converged console. | ~$10/user/mo ($10–$15+/user/mo + $200+/site/mo) | Sales-guided PoC / pilot evaluation | $3.7B+ valuation / ~$250M ARR |
+| **[Tailscale](https://tailscale.com/)** | **WireGuard-based mesh networking**—identity-provider auth, App Connectors, Kubernetes Operator, device posture, and granular ACLs. Best for teams wanting secure mesh connectivity without a full SASE platform. | $6/user/mo (Starter) / $8/user/mo (Standard) | Up to 3 users, 100 devices ($0 forever Personal) | $1.5B valuation / ~$100M ARR |
+| **[Forcepoint ONE](https://www.forcepoint.com/)** | **SSE platform minus networking baggage**—consolidates ZTNA, SWG, Remote Browser Isolation, CASB, and DLP across 300+ AWS PoPs. Best for organizations wanting SSE security without SD-WAN. | ~$4.58/user/mo ($55/user/yr Web; $150/user/yr Cloud) | Guided evaluation / trial via sales | ~$600M est. rev |
+| **[Versa SASE](https://versa-networks.com/)** | **Sovereign SASE**—deployed on customer's own infrastructure with multi-tenant consumption-based pricing and full data residency control. Best for service providers and enterprises needing sovereign SASE. | ~$7.50/user/mo (est. remote access; consumption-based) | 90-day SASE / Secure Access promotional trial | ~$150M+ est. rev |
 
 
 
-- **[Zscaler Zero Trust Exchange](https://www.zscaler.com/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **The largest in-line cloud security platform**—**160+ data centers** with **fully isolated control, data, and logging planes** so sensitive data never leaves its required jurisdiction . **Digital sovereignty**: dedicated US and European control planes, logging planes in six countries, and in-region SSL inspection and malware analysis—decrypted traffic is inspected locally and files never leave the jurisdiction . **Zero Trust Everywhere**: extends segmentation to branches (Zero Trust Branch), cloud workloads (Zero Trust Gateway, host-based Microsegmentation), and B2B partner collaboration (B2B Exchange) . **Best for**: enterprises needing global scale with strict data residency—accepting that Zscaler owns and operates its own cloud, which is the basis for its resilience claims .
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+  **Self-hosted Tailscale control server**—enables WireGuard mesh networking with identity-aware ACLs without relying on Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible Zero Trust mesh networking on their own infrastructure.
 
+- **[Tailscale (Open-Source Client)](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+  **Open-source WireGuard mesh client & daemon**—powers identity-based peer-to-peer encrypted tunnels, NAT traversal, and MagicDNS across endpoints. **Best for**: teams inspecting or extending the client-side Zero Trust overlay.
 
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+  **Open-source Zero Trust networking platform**—combines WireGuard-based P2P mesh with SSO/IdP integration, granular access controls, and self-hostable management. **Best for**: organizations wanting a turnkey open-source ZTNA mesh alternative.
 
-- **[Cloudflare One](https://www.cloudflare.com/zero-trust/)**  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  **Open-source authentication and authorization server**—provides FIDO2 WebAuthn, MFA, and OpenID Connect as a companion for reverse proxies like Traefik, Nginx, and Caddy. **Best for**: teams building a self-hosted Zero Trust access stack around existing proxies.
 
-  **SASE platform with a genuinely free tier**—**Free plan: 50 users, $0 forever** . **Anycast network**: **340 cities in 130 countries**, **590 Tbps** edge capacity, **13,000 interconnects** . **Single-pass inspection** for L3–L7 traffic at the data center closest to the source—no backhauling . **Access controls**: identity-based context from IdP groups, geolocation, device posture, session duration; **Remote Browser Isolation** natively integrated; **SSH command logging** with full replay . **Logging**: block policy decisions stored for a week, authentication logs for 6 months; **PII excluded by default** . **Best for**: teams under 50 users wanting enterprise-grade Zero Trust at zero cost—accepting that advanced DLP profiles and custom datasets require Contract plans .
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  **Identity-aware infrastructure access platform**—replaces SSH keys, VPNs, and static credentials with short-lived certificates for servers, Kubernetes, databases, and internal web apps. **Best for**: engineering teams needing unified Zero Trust access and session recording.
 
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+  **Scalable overlay networking tool**—built at Slack with a focus on performance, cryptographic host identity certificates, and distributed firewalling across cloud and on-prem hosts. **Best for**: high-scale east-west microsegmentation and overlay networking.
 
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  **Identity-aware reverse proxy**—provides clientless Zero Trust access to internal web applications with per-request authorization against OIDC/SAML identity providers. **Best for**: teams wanting clientless ZTNA for HTTP applications without a full SASE platform.
 
-- **[Palo Alto Prisma SASE](https://www.paloaltonetworks.com/prisma/sase)**  
-
-  **Converged Prisma Access + Prisma SD-WAN**—unified SASE Site License bundles SD-WAN and branch security for up to two redundant ION devices per site . **Five site tiers**: Very Small (25 Mbps) through X-Large (2.5 Gbps) . **Three Prisma Access editions**: **SWG** (Secure Internet), **ZTNA** (Secure Private Apps), and **Enterprise** (Secure All Apps) . **User feedback**: "strong security and networking in one platform" and "flexible platform offers global reach" are common praises; **"high pricing"** and **"roll-out can be complex"** are common criticisms . **Best for**: enterprises wanting SD-WAN and security under one branch license—accepting implementation complexity and higher cost .
-
-
-
-- **[Netskope One](https://www.netskope.com/)**  
-
-  **Data-centric SSE with next-gen SD-WAN**—**Zero Trust Engine** continuously gathers risk telemetry for real-time context; **NewEdge private cloud** covers **75+ regions** with **99.999% uptime** . **Security services**: SWG, CASB, ZTNA, FWaaS, and DLP/CASB as the "center of gravity" . **Performance SLAs**: **10ms latency** for unencrypted traffic, **50ms** for encrypted traffic inspection . **Free trial**: up to **500 users for 3 months** with a Netskope resource for setup . **Pricing benchmark**: **~$12–$18/user/month** for Netskope One, scaling with DLP/CASB scope, isolation seats, and NewEdge egress . **Best for**: organizations where data protection (who touched it, what left, where it sits) is the board's #1 concern .
-
-
-
-- **[Cato Networks](https://www.catonetworks.com/)**  
-
-  **AI-native SASE platform with modular adoption**—adopt **AI Security, SD-WAN, SSE, and Universal ZTNA** in any combination, each module standing on its own as an enterprise-grade solution . **Converged foundation**: single management console, single policy framework, single data lake—modules compound value when added . **Neural Edge**: GPU-powered global private backbone spanning **85+ PoPs**, **99.999% uptime SLA** . **Named a Leader in the 2025 Gartner Magic Quadrant for SASE Platforms** for the second consecutive year . **Pricing**: user-based and site-bandwidth pricing; licenses deployable gradually during the first 12 months with flexible consumption for bursts . **Best for**: organizations wanting to start with one capability and expand without reintroducing complexity—accepting that "modular adoption" is a positioning claim, not a technical guarantee of zero integration effort .
-
-
-
-- **[Cisco Secure Access](https://www.cisco.com/)**  
-
-  **Converged cloud security with three primary tiers**—**Essentials**, **Advantage**, and **DNS Defense** . **Essentials** covers **Secure Internet Access (SIA)** and **Secure Private Access (SPA)** in a single subscription and unified dashboard . **Capabilities**: ZTNA and VPNaaS for managed/unmanaged devices with posture assessment; SWG with URL/content filtering and advanced app controls; CASB with cloud app discovery, risk scoring, and SaaS tenant controls; malware analytics (sandbox, **500 samples/day**) . **Experience Insights** powered by Cisco ThousandEyes provides digital experience monitoring . **Add-ons**: DLP, Investigate Console, Remote Browser Advanced, RBI Risky, Threat Defense (L7/IPS) . **Best for**: Cisco-centric organizations wanting ZTNA, SWG, and CASB in one subscription—accepting that RBI Risky moved from SIA Essentials to a paid add-on .
-
-
-
-- **[Akamai Guardicore Platform](https://www.akamai.com/)**  
-
-  **Unified Zero Trust platform**—combines **Guardicore Segmentation** (granular software-defined microsegmentation, ransomware defense), **Enterprise Application Access** (identity and context-based app access), **Secure Internet Access Enterprise** (data exfiltration, malware, ransomware, phishing blocking), and **Akamai MFA** (FIDO2 anti-phishing) . **Beyond ZTNA**: ZTNA handles north-south remote access; Guardicore protects **east-west internal traffic** through microsegmentation—preventing lateral movement and ransomware . **DNS firewall** and intuitive management tools protect both legacy and cloud systems . **Best for**: organizations needing east-west microsegmentation alongside ZTNA—accepting that Akamai's Zero Trust story is segmentation-first, not SASE-converged-first .
-
-
-
-- **[Forcepoint ONE](https://www.forcepoint.com/)**  
-
-  **SSE platform minus the networking baggage**—consolidates **ZTNA, SWG, Remote Browser Isolation, and CASB** into a single product . **Additional capabilities**: content disarm and reconstruction, advanced threat protection, and data-loss prevention . **Delivery**: **300+ global points of presence** running on AWS infrastructure . **Pricing**: annual, per-user subscription with options for web, cloud, and private app security . **Best for**: organizations wanting SSE security without SD-WAN—accepting that Forcepoint One is explicitly **not SASE**—it is the security half of the equation .
-
-
-
-- **[Versa SASE](https://versa-networks.com/)**  
-
-  **Sovereign SASE with consumption-based pricing**—deployed on the **customer's own infrastructure**, checking three boxes: simplified regulatory compliance, full control over data residency and network flows, and optimized costs . **Success-based pricing**: small right-to-use fee per gateway instance, then **pay-per-service on a per-tenant basis** based on actual usage . **Multi-tenant model**: one tenant may need only SD-WAN; another may need full security stack plus remote user protection and strict data sovereignty—each priced to actual usage . **Best for**: service providers and enterprises with distinct user groups needing sovereign SASE without heavy upfront investment—accepting that "sovereign" means you operate the infrastructure .
-
-
-
-- **[Tailscale](https://tailscale.com/)**  
-
-  **WireGuard-based mesh networking with identity-provider authentication**—free for personal use, **Standard $8/user/month**, **Premium $18/user/month**, Enterprise custom . **Capabilities**: route traffic to SaaS applications (GitHub, Stripe, Salesforce) and internal apps with dynamic IPs via **App Connectors**; route and control Kubernetes traffic with the **Kubernetes Operator**; **device posture**, management, and approvals for continuous protection; granular grants and ACLs for least-privilege access . **Forrester TEI study**: **213% ROI over 3 years**, **$1.2M infrastructure savings**, **<6 months payback**, **70% lower breach exposure** . **Best for**: teams wanting secure connectivity without a full SASE platform—accepting that Tailscale is a mesh overlay, not a converged SSE/SD-WAN replacement .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OpenZiti](https://github.com/openziti/ziti)**  
-
-  **Open-source zero-trust networking platform** (Apache 2.0)—makes network services **invisible to unauthorized users** . **Identity for everything**: cryptographic identity for users, services, devices, and non-human workloads—**not IP-based** . **No VPNs or open ports**: connections route through the overlay; no VPN clients, no inbound firewall rules, no exposed ports . **Three deployment models**: **Network Access** (edge router at network boundary), **Host Access** (tunneler on same host as service), and **Embedded SDK** (strongest zero-trust—app holds its own identity) . **Policy-driven access**: fine-grained, identity-based policies; access can be **revoked in real time**, closing active connections . **Fully self-hostable**: run the entire platform on your infrastructure—no vendor dependencies . **Best for**: teams wanting a fully open-source zero-trust overlay for brownfield and greenfield applications—accepting that you operate the controller, routers, and identity management yourself .
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Pomerium** — Identity-aware reverse proxy providing clientless access to internal web apps—per-request authorization against OIDC/SAML. **Best for**: teams wanting zero-trust access to HTTP applications without a full SASE platform.
-
-- **Authelia** — Open-source authentication and authorization server with FIDO2 WebAuthn and OpenID Connect—companion for reverse proxies like Traefik and Caddy. **Best for**: teams building a self-hosted zero-trust stack around existing proxies.
-
-- **Headscale** — Self-hosted implementation of the Tailscale control server—enables WireGuard mesh with ACLs without Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible mesh networking on their own infrastructure.
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  **Open-source Zero Trust networking platform** (Apache 2.0)—makes network services invisible to unauthorized users via cryptographic identities, "dark services" with no open inbound ports, and Network/Host/Embedded SDK deployment models. **Best for**: teams wanting a fully self-hosted Zero Trust overlay for brownfield and greenfield applications.
 
 
 
@@ -130,7 +102,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -148,7 +120,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -179,3 +151,17 @@ Star the repo if you find it useful!
 **Made for security architects, network engineers, and platform teams evaluating Zero Trust Security Exchange and SASE infrastructure.**  
 
 Let's make Zero Trust choices more open, architecture-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Zero-Trust-Security-Exchange&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Zero-Trust-Security-Exchange&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Zero Trust Security Exchange**! If you found this curated list helpful for evaluating SASE, SSE, ZTNA, or open-source Zero Trust overlays:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your security and platform engineering teams
+
+If you'd like to support ongoing curation and open-source maintenance, consider [sponsoring on GitHub](https://github.com/sponsors/ishandutta2007) ☕.
