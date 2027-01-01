@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Security-Exchange/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Security-Exchange?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Security-Exchange/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Security-Exchange?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -72,28 +72,28 @@ The global Zero Trust Security & SASE market is valued at **$35B–$40B+ in 2026
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   **Self-hosted Tailscale control server**—enables WireGuard mesh networking with identity-aware ACLs without relying on Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible Zero Trust mesh networking on their own infrastructure.
 
-- **[Tailscale (Open-Source Client)](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale (Open-Source Client)](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   **Open-source WireGuard mesh client & daemon**—powers identity-based peer-to-peer encrypted tunnels, NAT traversal, and MagicDNS across endpoints. **Best for**: teams inspecting or extending the client-side Zero Trust overlay.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   **Open-source Zero Trust networking platform**—combines WireGuard-based P2P mesh with SSO/IdP integration, granular access controls, and self-hostable management. **Best for**: organizations wanting a turnkey open-source ZTNA mesh alternative.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   **Open-source authentication and authorization server**—provides FIDO2 WebAuthn, MFA, and OpenID Connect as a companion for reverse proxies like Traefik, Nginx, and Caddy. **Best for**: teams building a self-hosted Zero Trust access stack around existing proxies.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   **Identity-aware infrastructure access platform**—replaces SSH keys, VPNs, and static credentials with short-lived certificates for servers, Kubernetes, databases, and internal web apps. **Best for**: engineering teams needing unified Zero Trust access and session recording.
 
-- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   **Scalable overlay networking tool**—built at Slack with a focus on performance, cryptographic host identity certificates, and distributed firewalling across cloud and on-prem hosts. **Best for**: high-scale east-west microsegmentation and overlay networking.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   **Identity-aware reverse proxy**—provides clientless Zero Trust access to internal web applications with per-request authorization against OIDC/SAML identity providers. **Best for**: teams wanting clientless ZTNA for HTTP applications without a full SASE platform.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   **Open-source Zero Trust networking platform** (Apache 2.0)—makes network services invisible to unauthorized users via cryptographic identities, "dark services" with no open inbound ports, and Network/Host/Embedded SDK deployment models. **Best for**: teams wanting a fully self-hosted Zero Trust overlay for brownfield and greenfield applications.
 
 
